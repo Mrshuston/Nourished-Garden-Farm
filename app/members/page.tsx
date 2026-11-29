@@ -26,7 +26,7 @@ export default async function MembersPage() {
           <h1>Welcome{user.user_metadata.full_name ? `, ${String(user.user_metadata.full_name).split(" ")[0]}` : ""}.</h1>
           <p>Your purchased programs and free resources live here. Return anytime and continue at your own pace.</p>
         </div>
-        <CustomerPortalButton />
+        <div className="button-row"><a className="button button-primary" href="https://app.cohere.live/membergarden">Join Member Garden</a><CustomerPortalButton /></div>
       </section>
       <DailyInspiration />
       {isOwnerEmail(user.email) && (
