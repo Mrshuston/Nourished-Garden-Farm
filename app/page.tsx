@@ -1,46 +1,26 @@
 import Link from "next/link";
 import "./home.css";
 
-const selfPacedPrograms = [
-  { title: "Rooted & Radiant · 6 weeks", price: "$1 now", slug: "rooted-radiant" },
-  { title: "Clean Eating Made Simple", price: "$59", slug: "clean-eating-made-simple" },
-  { title: "Garden to Wellness", price: "$79", slug: "garden-to-wellness" },
-  { title: "Red Light Foundations", price: "$39", slug: "red-light-foundations" },
-];
-
 export default function HomePage() {
   return (
     <main className="new-home">
       <section className="new-hero"><div className="home-wrap">
-        <p className="eyebrow">Online holistic health coaching</p>
-        <h1>Calmer homes and steadier habits, grown one small step at a time.</h1>
-        <p className="new-lede">Health coaching for busy families and women who want simple routines that last. Start with a free guide, then go as deep as you need.</p>
-        <div className="button-row"><Link className="button button-gold" href="/program-finder">Find my program in 2 minutes</Link><Link className="button button-secondary" href="/programs/calmer-family-week">Get the free 7-day guide</Link></div>
+        <p className="eyebrow">Neurodivergent-affirming coaching</p>
+        <h1>More ease for neurodivergent lives, one supportive step at a time.</h1>
+        <p className="new-lede">Practical coaching and gentle resources for adults, parents, and families navigating ADHD, anxiety, depression, autism, and everyday overwhelm.</p>
+        <div className="button-row"><Link className="button button-gold" href="/program-finder">Find your next step</Link><Link className="button button-secondary" href="/programs/calmer-family-week">Get the free family-week guide</Link></div>
         <p className="trust-line">🌿 Small habits · Strong roots · Healthier lives</p>
       </div></section>
 
       <section id="programs" className="program-ladder-section"><div className="home-wrap">
-        <p className="eyebrow">A path that grows with you</p><h2>Start where you are. Go deeper when you&apos;re ready.</h2>
-        <p className="new-lede">Choose the level of education, accountability, and personal support that fits your season of life.</p>
+        <p className="eyebrow">A path that grows with you</p><h2>Four ways to find support that fits.</h2>
+        <p className="new-lede">Choose a gentle free resource, a supportive group, private coaching, or an ongoing community.</p>
         <div className="program-ladder">
-          <article className="ladder-step ladder-free"><div><p className="eyebrow">1 · Start</p><h3>Free guide</h3><p>5 Simple Changes for a Calmer Family Week—a gentle seven-day starting point.</p></div><strong className="ladder-price">Free</strong><Link className="ladder-link" href="/programs/calmer-family-week">Get the guide →</Link></article>
-          <article className="ladder-step ladder-guides">
-            <div><p className="eyebrow">2 · Learn</p><h3>Self-paced programs</h3><p>Practical education you can use on your own schedule, without pressure.</p></div><strong className="ladder-price">$39–$97</strong>
-            <div className="program-mini-grid">{selfPacedPrograms.map((program) => <Link key={program.slug} href={`/programs/${program.slug}`}><span>{program.title}</span><b>{program.price}</b></Link>)}</div>
-            <p className="launch-note">Rooted &amp; Radiant is $1 through October 20, 2026, then $97.</p>
-          </article>
-          <article className="ladder-step ladder-group"><div><p className="eyebrow">3 · Grow Together</p><h3>Live group coaching</h3><p>Live calls, a small supportive group, and a plan built for your current season.</p></div><strong className="ladder-price">$597–$797</strong><a className="ladder-link" href="https://calendly.com/thenourishedgardens/calm-call" target="_blank" rel="noreferrer">Ask about the next group →</a></article>
-          <article className="ladder-step ladder-private"><div><p className="eyebrow">4 · Personal Support</p><h3>Rooted &amp; Regulated</h3><p>Private 12-week coaching for neurodivergent adults, parents, and families who want practical routines and home systems.</p></div><strong className="ladder-price">$1,497</strong><Link className="ladder-link" href="/programs/rooted-regulated-private">Explore private coaching →</Link></article>
+          <article className="ladder-step ladder-free"><div><p className="eyebrow">1 · Start</p><h3>5 Simple Changes for a Calmer Family Week</h3><p>A free seven-day guide with approachable ideas for calmer family routines.</p></div><strong className="ladder-price">Free</strong><Link className="ladder-link" href="/programs/calmer-family-week">Get the guide →</Link></article>
+          <article className="ladder-step ladder-group"><div><p className="eyebrow">2 · Grow Together</p><h3>Focused &amp; Flourishing</h3><p>Eight-week live group coaching for adults with ADHD. Tuesdays, 5–6 PM Eastern, starting January 5, 2027.</p></div><strong className="ladder-price">$597</strong><Link className="ladder-link" href="/programs/focused-flourishing">Explore group coaching →</Link></article>
+          <article className="ladder-step ladder-private"><div><p className="eyebrow">3 · Personal Support</p><h3>Rooted &amp; Regulated Private Coaching</h3><p>Private 12-week coaching for neurodivergent adults, parents, and families, with six private 30-minute sessions every other week.</p></div><strong className="ladder-price">$1,497</strong><Link className="ladder-link" href="/programs/rooted-regulated-private">Explore private coaching →</Link></article>
+          <article className="ladder-step ladder-membership"><div><p className="eyebrow">4 · Stay Connected</p><h3>Member Garden</h3><p>An ongoing membership community for steady encouragement and support.</p></div><strong className="ladder-price">$27/month</strong><Link className="ladder-link" href="/members">Explore Member Garden →</Link></article>
         </div>
-      </div></section>
-
-      <section id="coaching" className="flagship-section"><div className="home-wrap">
-        <p className="eyebrow">Live group coaching</p><h2>Built for two kinds of busy.</h2>
-        <div className="flagship-grid">
-          <article className="flagship-card"><p className="card-kicker">For parents and families</p><h3>Calm &amp; Capable Kids</h3><p className="card-meta">12 weeks · Live group calls · $697</p><ul><li>Create calmer mornings, transitions, and bedtimes.</li><li>Build supportive routines around your child&apos;s strengths.</li><li>Gain education, accountability, and parent encouragement.</li></ul><Link className="button button-primary" href="/programs/adhd-parent-roadmap">See the program</Link></article>
-          <article className="flagship-card"><p className="card-kicker">For women over 40</p><h3>Rooted &amp; Renewed</h3><p className="card-meta">12 weeks · Live group calls · $597</p><ul><li>Build steadier habits for nourishment, movement, and rest.</li><li>Create routines that work with a full family schedule.</li><li>Focus on consistent progress without a rigid plan.</li></ul><Link className="button button-primary" href="/programs/rooted-renewed">See the program</Link></article>
-        </div>
-        <p className="choice-note">Not sure which fits? <Link href="/program-finder">Take the two-minute quiz</Link> or <a href="https://calendly.com/thenourishedgardens/calm-call" target="_blank" rel="noreferrer">book a free call</a>.</p>
       </div></section>
 
       <section id="about" className="about-home-section"><div className="home-wrap about-home-grid">
