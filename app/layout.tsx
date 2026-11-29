@@ -4,7 +4,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: { default: "The Nourished Garden & Farm", template: "%s | The Nourished Garden & Farm" },
-  description: "Online holistic health coaching that helps individuals and families build healthier habits, calmer routines, and brighter tomorrows.",
+  description: "Neurodivergent-affirming coaching and resources for adults, parents, and families navigating ADHD, anxiety, depression, and autism.",
   manifest: "/manifest.webmanifest",
   appleWebApp: { capable: true, title: "Nourished Garden", statusBarStyle: "default" },
   icons: {
