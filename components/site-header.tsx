@@ -6,6 +6,8 @@ import { useEffect, useState } from "react";
 import { createClient } from "@/lib/supabase/client";
 import { SignOutButton } from "@/components/sign-out-button";
 
+const showMemberGarden = false;
+
 export function SiteHeader() {
   const [signedIn, setSignedIn] = useState(false);
   useEffect(() => {
@@ -29,9 +31,9 @@ export function SiteHeader() {
       <nav aria-label="Main navigation">
         <Link href="/#about">About</Link>
         <Link href="/programs">Programs</Link>
+        {showMemberGarden && <Link href="/members">Member Garden</Link>}
         <Link href="/program-finder">Find my program</Link>
         <Link href="/#coaching">Coaching</Link>
-        <Link href="/members">Member Garden</Link>
       </nav>
       <div className="header-actions">
         {!signedIn && <Link className="button button-ghost" href="/sign-in">Sign in</Link>}
