@@ -1,6 +1,8 @@
 import Link from "next/link";
 import "./home.css";
 
+const showMemberGarden = false;
+
 export default function HomePage() {
   return (
     <main className="new-home">
@@ -13,13 +15,13 @@ export default function HomePage() {
       </div></section>
 
       <section id="programs" className="program-ladder-section"><div className="home-wrap">
-        <p className="eyebrow">A path that grows with you</p><h2>Four ways to find support that fits.</h2>
-        <p className="new-lede">Choose a gentle free resource, a supportive group, private coaching, or an ongoing community.</p>
+        <p className="eyebrow">A path that grows with you</p><h2>Three ways to find support that fits.</h2>
+        <p className="new-lede">Choose a gentle free resource, a supportive group, or private coaching.</p>
         <div className="program-ladder">
           <article className="ladder-step ladder-free"><div><p className="eyebrow">1 · Start</p><h3>5 Simple Changes for a Calmer Family Week</h3><p>A free seven-day guide with approachable ideas for calmer family routines.</p></div><strong className="ladder-price">Free</strong><Link className="ladder-link" href="/programs/calmer-family-week">Get the guide →</Link></article>
           <article className="ladder-step ladder-group"><div><p className="eyebrow">2 · Grow Together</p><h3>Focused &amp; Flourishing</h3><p>Eight-week live group coaching for adults with ADHD. Tuesdays, 5–6 PM Eastern, starting January 5, 2027.</p></div><strong className="ladder-price">$597</strong><Link className="ladder-link" href="/programs/focused-flourishing">Explore group coaching →</Link><a className="button button-primary" href="https://app.cohere.live/focusedflourishing">Join Focused &amp; Flourishing</a></article>
           <article className="ladder-step ladder-private"><div><p className="eyebrow">3 · Personal Support</p><h3>Rooted &amp; Regulated Private Coaching</h3><p>Private 12-week coaching for neurodivergent adults, parents, and families, with six private 30-minute sessions every other week.</p></div><strong className="ladder-price">$1,497</strong><Link className="ladder-link" href="/programs/rooted-regulated-private">Explore private coaching →</Link><a className="button button-primary" href="https://app.cohere.live/rootedregulatedprivatecoaching">Enroll in Rooted &amp; Regulated</a></article>
-          <article className="ladder-step ladder-membership"><div><p className="eyebrow">4 · Stay Connected</p><h3>Member Garden</h3><p>An ongoing membership community for steady encouragement and support.</p></div><strong className="ladder-price">$27/month</strong><Link className="ladder-link" href="/members">Explore Member Garden →</Link><a className="button button-primary" href="https://app.cohere.live/membergarden">Join Member Garden</a></article>
+          {showMemberGarden && <article className="ladder-step ladder-membership"><div><p className="eyebrow">4 · Stay Connected</p><h3>Member Garden</h3><p>An ongoing membership community for steady encouragement and support.</p></div><strong className="ladder-price">$27/month</strong><Link className="ladder-link" href="/members">Explore Member Garden →</Link><a className="button button-primary" href="https://app.cohere.live/membergarden">Join Member Garden</a></article>}
         </div>
       </div></section>
 
