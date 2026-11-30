@@ -7,9 +7,9 @@ export default function HomePage() {
   return (
     <main className="new-home">
       <section className="new-hero"><div className="home-wrap">
-        <p className="eyebrow">Neurodivergent-affirming coaching</p>
-        <h1>More ease for neurodivergent lives, one supportive step at a time.</h1>
-        <p className="new-lede">Practical coaching and gentle resources for adults, parents, and families navigating ADHD, anxiety, depression, autism, and everyday overwhelm.</p>
+        <p className="eyebrow">Mom to mom help for neurodivergent kids to ease the pressure</p>
+        <h1>You know your child best. You don&apos;t have to carry it all alone.</h1>
+        <p className="new-lede">Practical coaching from a mom who&apos;s been there, with gentle routines and home systems for families navigating ADHD, anxiety, autism and everyday overwhelm.</p>
         <div className="button-row"><Link className="button button-gold" href="/program-finder">Find your next step</Link><Link className="button button-secondary" href="/programs/calmer-family-week">Get the free family-week guide</Link></div>
         <p className="trust-line">🌿 Small habits · Strong roots · Healthier lives</p>
       </div></section>
