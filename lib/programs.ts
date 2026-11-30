@@ -32,7 +32,7 @@ export const programs: Program[] = [
     slug: "rooted-regulated-private",
     title: "Rooted & Regulated Private Coaching",
     eyebrow: "Private neurodivergent coaching",
-    description: "Private 12-week coaching for neurodivergent adults, parents, and families navigating ADHD, anxiety, depression, autism, or overlapping needs.",
+    description: "Private 12-week coaching for moms of neurodivergent kids navigating ADHD, anxiety, depression, autism, or overlapping needs.",
     outcome: "Build practical routines and supports around your needs, strengths, sensory preferences, and capacity.",
     length: "12 weeks",
     price: "$1,497",
