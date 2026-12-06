@@ -12,7 +12,7 @@ export default function HomePage() {
         <p className="new-lede">Practical, compassionate coaching for moms navigating ADHD, autism, anxiety, and the everyday overwhelm that can come with family life.</p>
         <p className="new-lede">Together, we&apos;ll find small, doable ways to bring more steadiness to your routines—without asking you to become a different kind of mom.</p>
         <div className="button-row"><Link className="button button-gold" href="/program-finder">Find your next step</Link><Link className="button button-secondary" href="/programs/calmer-family-week">Get the free family-week guide</Link></div>
-        <div className="hero-call"><a className="button button-primary" href="https://calendly.com/thenourishedgardens/calm-call" target="_blank" rel="noreferrer">Book Your Free Family Wellness Call</a><p>A getle conversation. No pressure to have it all figured out.</p></div>
+        <div className="hero-call"><a className="button button-primary" href="https://calendly.com/thenourishedgardens/calm-call" target="_blank" rel="noreferrer">Book Your Free Family Wellness Call</a><p>A gentle conversation. No pressure to have it all figured out.</p></div>
         <p className="trust-line">🌿 Small habits · Strong roots · Healthier lives</p>
       </div></section>
 
