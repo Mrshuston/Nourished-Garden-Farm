@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import "./home.css";
 
@@ -50,7 +51,7 @@ export default function HomePage() {
       </div></section>
 
       <section id="about" className="about-home-section"><div className="home-wrap about-home-grid">
-        <div className="about-symbol" aria-hidden="true">🌻</div><div><p className="eyebrow">Why this work matters</p><h2>Nourishing the body from the soil to the soul.</h2><p>Kassandra created The Nourished Garden &amp; Farm after 11 years in the medical field and her own experience searching for realistic ways to support her family.</p><p>Her approach turns overwhelming wellness goals into manageable habits involving food, rest, movement, family routines, organization, and practical garden-grown skills. Coaching is compassionate, educational, and designed to work alongside—not replace—licensed healthcare.</p></div>
+        <Image className="about-photo" src="/images/kassandra.jpg" alt="Kassandra Huston smiling in front of her garden and red barn in Maine" width={900} height={1200} sizes="(max-width: 404px) calc(100vw - 44px), 360px" /><div><p className="eyebrow">Why this work matters</p><h2>Nourishing the body from the soil to the soul.</h2><p>Kassandra created The Nourished Garden &amp; Farm after 11 years in the medical field and her own experience searching for realistic ways to support her family.</p><p>Her approach turns overwhelming wellness goals into manageable habits involving food, rest, movement, family routines, organization, and practical garden-grown skills. Coaching is compassionate, educational, and designed to work alongside—not replace—licensed healthcare.</p></div>
       </div></section>
 
       <section id="faq" className="faq-section"><div className="home-wrap">
